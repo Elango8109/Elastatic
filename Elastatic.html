@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Women's Safety Shoe — Defender Pro</title>
+  <meta name="description" content="Defender Pro women's safety shoe — slip-resistant, steel toe, comfortable fit. Ideal for factories, labs, and fieldwork." />
+  <meta name="author" content="Your Brand" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👟</text></svg>">
+  <style>
+    :root{
+      --accent:#0b6efd;
+      --muted:#6b7280;
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --radius:12px;
+      --maxw:1100px;
+      --gap:1.25rem;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color: #0f172a;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg, var(--bg), #eef2ff 60%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:2rem;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+    }
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      margin:0 auto;
+      display:grid;
+      grid-template-columns: 1fr 380px;
+      gap:var(--gap);
+      align-items:start;
+    }
+
+    /* Header */
+    header{
+      grid-column:1/-1;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:1rem;
+      margin-bottom:0.5rem;
+    }
+    .brand{
+      display:flex;
+      gap:0.75rem;
+      align-items:center;
+      text-decoration:none;
+      color:inherit;
+    }
+    .logo{
+      width:44px;
+      height:44px;
+      border-radius:10px;
+      background:linear-gradient(135deg,#0b6efd,#7c3aed);
+      display:grid;
+      place-items:center;
+      color:white;
+      font-weight:700;
+      font-size:20px;
+      box-shadow:0 6px 18px rgba(12,36,79,0.12);
+    }
+    .brand h1{font-size:1.05rem;margin:0}
+    .brand p{margin:0;font-size:0.8rem;color:var(--muted)}
+
+    /* Main product card */
+    .product-card{
+      background:transparent;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:var(--gap);
+    }
+
+    .hero{
+      display:flex;
+      gap:var(--gap);
+      align-items:center;
+    }
+    .visual{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:1rem;
+      width:100%;
+      box-shadow:0 10px 30px rgba(15,23,42,0.06);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    /* simple shoe illustration */
+    .shoe {
+      width:320px;
+      max-width:100%;
+    }
+
+    .details{
+      padding:1rem;
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 10px 30px rgba(15,23,42,0.06);
+      display:flex;
+      flex-direction:column;
+      gap:0.75rem;
+    }
+    .price-row{display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap}
+    .price{font-size:1.5rem;font-weight:700}
+    .badge{background:#e6f0ff;color:#0b4fd6;padding:0.25rem 0.6rem;border-radius:999px;font-weight:600;font-size:0.85rem}
+    .small{font-size:0.9rem;color:var(--muted)}
+
+    .cta{
+      display:flex;
+      gap:0.5rem;
+      margin-top:0.5rem;
+    }
+    .btn{
+      border:0;padding:0.7rem 1rem;border-radius:10px;font-weight:700;cursor:pointer;
+      box-shadow:0 6px 18px rgba(11,110,253,0.12);
+      display:inline-flex;align-items:center;gap:0.5rem;
+    }
+    .btn-primary{background:var(--accent);color:white}
+    .btn-outline{background:transparent;border:2px solid rgba(15,23,42,0.06);color:var(--accent)}
+
+    /* Right column specifics */
+    aside{
+      position:sticky;
+      top:2rem;
+      align-self:start;
+    }
+    .card{
+      background:var(--card);
+      padding:1rem;
+      border-radius:var(--radius);
+      box-shadow:0 10px 30px rgba(15,23,42,0.06);
+      display:flex;
+      flex-direction:column;
+      gap:0.75rem;
+    }
+    .specs{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem}
+    .specs div{background:#f8fafc;padding:0.5rem;border-radius:8px;text-align:center;font-weight:600}
+
+    /* Gallery */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:0.5rem;
+    }
+    .thumb{
+      border-radius:10px;
+      overflow:hidden;
+      background:linear-gradient(180deg,#fff,#f6f9ff);
+      height:64px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:0.8rem;
+      color:var(--muted);
+      border:1px solid rgba(15,23,42,0.03);
+    }
+
+    /* Reviews */
+    .reviews{display:flex;flex-direction:column;gap:0.6rem}
+    .review{background:#fff;padding:0.75rem;border-radius:10px;border:1px solid rgba(11,110,253,0.06)}
+    .stars{color:#ffb020;font-weight:700}
+
+    /* Footer */
+    footer{grid-column:1/-1;text-align:center;font-size:0.9rem;color:var(--muted);margin-top:1rem}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .container{grid-template-columns:1fr; padding:0}
+      aside{position:static}
+      .hero{flex-direction:column-reverse}
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <header>
+      <a class="brand" href="#" aria-label="Your Brand home">
+        <div class="logo">DF</div>
+        <div>
+          <h1>Defender Footwear</h1>
+          <p>Women's safety shoe — Defender Pro</p>
+        </div>
+      </a>
+
+      <nav aria-label="Top actions" style="display:flex;gap:0.5rem">
+        <a class="small" href="#specs">Specs</a>
+        <a class="small" href="#reviews">Reviews</a>
+        <a class="small" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Left / main column -->
+    <section class="product-card" aria-labelledby="product-title">
+      <div class="hero" style="grid-column:1/2">
+        <div class="visual" aria-hidden="true">
+          <!-- Inline SVG shoe illustration (keeps it single-file) -->
+          <svg class="shoe" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a safety shoe">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#0b6efd"/>
+                <stop offset="1" stop-color="#7c3aed"/>
+              </linearGradient>
+            </defs>
+            <rect width="100%" height="100%" fill="transparent"/>
+            <!-- Simple stylized shoe -->
+            <g transform="translate(40,40) scale(0.9)">
+              <path d="M60 200 C120 80, 420 60, 660 120 C700 135,720 180,700 210 C660 260,520 300,260 300 C160 300,70 260,60 200 Z" fill="#f3f6ff"/>
+              <path d="M120 210 C180 130,420 120,600 160 C660 176,690 210,670 230 C630 270,500 300,260 300 C160 300,110 270,120 210 Z" fill="url(#g1)"/>
+              <rect x="140" y="160" rx="10" ry="10" width="330" height="55" fill="#fff" opacity="0.18"/>
+              <circle cx="520" cy="200" r="22" fill="#fff" opacity="0.12"/>
+              <text x="170" y="200" font-family="Inter,Arial" font-size="30" fill="#fff">Women's Safety</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="details" aria-labelledby="product-title">
+          <div>
+            <h2 id="product-title" style="margin:0;font-size:1.25rem">Defender Pro — Women's Safety Shoe</h2>
+            <p class="small" style="margin-top:0.25rem">Steel toe • Slip-resistant • Breathable lining • Lightweight</p>
+          </div>
+
+          <div class="price-row" aria-hidden="false">
+            <div class="price">₹1,899</div>
+            <div class="badge">Best Seller</div>
+            <div class="small">Free delivery across India • 30-day returns</div>
+          </div>
+
+          <ul style="margin:0;padding-left:1.1rem;color:var(--muted);font-size:0.95rem">
+            <li>Certified steel-toe protection (ASTM equivalent)</li>
+            <li>Anti-slip rubber outsole for oily/wet surfaces</li>
+            <li>Ergonomic insole with memory foam for long shifts</li>
+            <li>Available sizes: UK 3 — 9 (half sizes)</li>
+          </ul>
+
+          <div class="cta" role="group" aria-label="Actions">
+            <button class="btn btn-primary" onclick="buyNow()">Add to cart — ₹1,899</button>
+            <button class="btn btn-outline" onclick="location.href='#contact'">Ask a question</button>
+          </div>
+
+          <div class="small" style="margin-top:0.5rem">Shipping: 2–5 business days. Order now — limited stock!</div>
+        </div>
+      </div>
+
+      <!-- Features / description -->
+      <div style="grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)">
+        <article class="card" aria-labelledby="features-title">
+          <h3 id="features-title" style="margin:0 0 0.3rem 0">Why choose Defender Pro?</h3>
+          <p class="small" style="margin:0 0 0.6rem 0">Built for safety without sacrificing comfort. Designed for women on the move — from workshops and warehouses to hospital staff and field engineers.</p>
+          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:0.6rem">
+            <div style="background:#f8fafc;padding:0.6rem;border-radius:10px">
+              <strong>Steel Toe</strong>
+              <div class="small">Protects from impact and compression</div>
+            </div>
+            <div style="background:#f8fafc;padding:0.6rem;border-radius:10px">
+              <strong>Slip Resistant</strong>
+              <div class="small">Meets oil & water grip tests</div>
+            </div>
+            <div style="background:#f8fafc;padding:0.6rem;border-radius:10px">
+              <strong>Breathable</strong>
+              <div class="small">Keeps feet dry on long shifts</div>
+            </div>
+            <div style="background:#f8fafc;padding:0.6rem;border-radius:10px">
+              <strong>Lightweight</strong>
+              <div class="small">All-day comfort — less fatigue</div>
+            </div>
+          </div>
+        </article>
+
+        <aside>
+          <div class="card" id="specs" aria-labelledby="specs-title">
+            <h4 id="specs-title" style="margin:0">Quick specs</h4>
+            <div class="specs" style="margin-top:0.6rem">
+              <div>Steel Toe</div>
+              <div>Slip Resistant</div>
+              <div>Memory Foam</div>
+              <div>360g/pc (avg)</div>
+            </div>
+
+            <div style="margin-top:0.6rem">
+              <label for="size">Choose size</label>
+              <select id="size" style="width:100%;padding:0.6rem;border-radius:8px;border:1px solid #e6eefc;margin-top:0.4rem">
+                <option>UK 3 (EU 36)</option>
+                <option>UK 3.5 (EU 36.5)</option>
+                <option>UK 4 (EU 37)</option>
+                <option>UK 4.5 (EU 38)</option>
+                <option>UK 5 (EU 39)</option>
+                <option>UK 6 (EU 40)</option>
+                <option>UK 7 (EU 41)</option>
+                <option>UK 8 (EU 42)</option>
+                <option>UK 9 (EU 43)</option>
+              </select>
+            </div>
+
+            <div style="display:flex;gap:0.5rem;margin-top:0.6rem">
+              <button class="btn btn-primary" style="flex:1" onclick="buyNow()">Buy Now</button>
+              <button class="btn btn-outline" style="flex:1" onclick="addToWishlist()">Wishlist</button>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:0.75rem">
+            <h4 style="margin:0 0 0.4rem 0">Gallery</h4>
+            <div class="gallery" aria-hidden="false">
+              <div class="thumb">Side view</div>
+              <div class="thumb">Top view</div>
+              <div class="thumb">Sole closeup</div>
+              <div class="thumb">Lining</div>
+              <div class="thumb">Toe protection</div>
+              <div class="thumb">Size chart</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Reviews -->
+      <div style="grid-column:1/-1" id="reviews" aria-labelledby="reviews-title">
+        <h3 id="reviews-title" style="margin-bottom:0.5rem">Customer reviews</h3>
+        <div class="reviews">
+          <div class="review"><div style="display:flex;justify-content:space-between;align-items:center"><strong>Priya S.</strong><div class="stars">★★★★★</div></div><div class="small">Comfortable and sturdy. Perfect for my 12-hour shifts.</div></div>
+          <div class="review"><div style="display:flex;justify-content:space-between;align-items:center"><strong>Anita R.</strong><div class="stars">★★★★☆</div></div><div class="small">Good fit. The sole grip is excellent. Wish there were more color options.</div></div>
+        </div>
+      </div>
+
+      <!-- Contact form -->
+      <div style="grid-column:1/-1" id="contact" aria-labelledby="contact-title">
+        <h3 id="contact-title" style="margin-bottom:0.4rem">Contact / Ask a question</h3>
+        <form class="card" onsubmit="event.preventDefault(); sendMessage()" aria-label="Contact form">
+          <label>
+            <span class="small">Your name</span>
+            <input id="name" required placeholder="Your full name" style="width:100%;padding:0.6rem;border-radius:8px;border:1px solid #e6eefc;margin-top:0.35rem">
+          </label>
+
+          <label>
+            <span class="small">Email</span>
+            <input id="email" type="email" required placeholder="you@example.com" style="width:100%;padding:0.6rem;border-radius:8px;border:1px solid #e6eefc;margin-top:0.35rem">
+          </label>
+
+          <label>
+            <span class="small">Message</span>
+            <textarea id="message" rows="4" placeholder="Any questions about sizes, materials, delivery..." style="width:100%;padding:0.6rem;border-radius:8px;border:1px solid #e6eefc;margin-top:0.35rem"></textarea>
+          </label>
+
+          <div style="display:flex;gap:0.5rem;align-items:center">
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <div id="contact-status" class="small" style="color:var(--muted)"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Right column: (empty since left is big) -->
+    <aside aria-hidden="true"></aside>
+
+    <footer>
+      © <span id="year"></span> Defender Footwear — Women's safety shoe. Made for safety, designed for comfort.
+    </footer>
+  </main>
+
+  <script>
+    // small interactive stubs
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function buyNow(){
+      alert('Added to cart — this is a demo. Implement cart backend to complete checkout.');
+    }
+    function addToWishlist(){
+      alert('Added to wishlist — demo mode.');
+    }
+    function sendMessage(){
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msg = document.getElementById('message').value.trim();
+      const status = document.getElementById('contact-status');
+
+      if(!name || !email){
+        status.textContent = 'Please provide name and email.';
+        return;
+      }
+      // Demo: show message locally (in real site, post to API)
+      status.textContent = 'Message sent — we will reply to ' + email;
+      setTimeout(()=> status.textContent = '', 5000);
+      document.getElementById('name').value='';
+      document.getElementById('email').value='';
+      document.getElementById('message').value='';
+    }
+  </script>
+
+  <!-- Structured data for SEO (Product) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Product",
+    "name":"Defender Pro Women's Safety Shoe",
+    "image":[
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='400'%3E%3Crect width='800' height='400' fill='%23ffffff'/%3E%3Ctext x='20' y='40' font-size='18'%3EDefender Pro%3C/text%3E%3C/svg%3E"
+    ],
+    "description":"Defender Pro women's safety shoe with steel toe and slip-resistant sole. Comfortable memory foam insole.",
+    "sku":"DF-WSS-001",
+    "brand":{"@type":"Brand","name":"Defender Footwear"},
+    "offers":{
+      "@type":"Offer",
+      "priceCurrency":"INR",
+      "price":"1899",
+      "availability":"https://schema.org/InStock",
+      "url":window.location.href
+    }
+  }
+  </script>
+</body>
+</html>
